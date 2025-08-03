@@ -25,9 +25,7 @@ public class Book {
         System.out.println("Book Name: "+bookName);
         System.out.println("Id: "+id);
     }
-
-
-
+    
 
 
 
